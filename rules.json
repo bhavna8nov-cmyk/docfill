@@ -1,0 +1,4 @@
+[
+  {"field": "test_report", "keyword": "test", "pattern": "Report No[.:\\s]+(TR-\\d+)"},
+  {"field": "heat_certificate", "keyword": "heat", "pattern": "Certificate No[.:\\s]+(HC-\\d+)"}
+]

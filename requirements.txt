@@ -1,0 +1,7 @@
+pandas
+openpyxl
+pdfplumber
+reportlab
+# optional, for --ocr (also install Tesseract and Poppler)
+# pytesseract
+# pdf2image
